@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Worthy Vault</title>
+
+    <link rel="stylesheet" href="style.css">
+
+        <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🔒 The Worthy Vault</h1>
+
+        <p class="subtitle">
+            Only those worthy may unlock the secret.
+        </p>
+
+        <div class="riddle">
+
+            <h2>🧩 Clue</h2>
+
+            <p>
+                “A gesture of approval opens the path.<br>
+                A gesture of rejection keeps it sealed.”
+            </p>
+
+        </div>
+
+        <div class="camera-section">
+            <div id="webcam-container"></div>
+        </div>
+
+        <button onclick="init()">
+            Start Scanner
+        </button>
+
+        <div id="status">
+            🔒 Locked
+        </div>
+
+        <div id="label-container"></div>
+
+    </div>
+
+    <script defer src="script.js"></script>
+
+</body>
+
+</html>
